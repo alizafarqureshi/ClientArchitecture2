@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE content SYSTEM "content.dtd">
+<content>
+    <page id="p1">
+        <title>Secure Page 1 (XML)</title>
+        <body>You are logged in. This page was generated from XML + XSL.</body>
+        <link target="p2" text="Go to Page 2"/>
+    </page>
+
+    <page id="p2">
+        <title>Secure Page 2 (XML)</title>
+        <body>This is page 2 generated from XML + XSL.</body>
+        <link target="p1" text="Back to Page 1"/>
+    </page>
+</content>

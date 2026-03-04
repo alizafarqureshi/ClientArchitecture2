@@ -1,0 +1,10 @@
+<!ELEMENT content (page+)>
+        <!ELEMENT page (title, body, link*)>
+        <!ATTLIST page id ID #REQUIRED>
+
+        <!ELEMENT title (#PCDATA)>
+        <!ELEMENT body (#PCDATA)>
+
+        <!ELEMENT link EMPTY>
+        <!ATTLIST link target IDREF #REQUIRED>
+        <!ATTLIST link text CDATA #REQUIRED>
